@@ -62,7 +62,7 @@ alias rmrf="rm -rf"
 
 alias lgit="lazygit"
 alias lg="lazygit"
-alias ls="eza"
+alias ls="eza --icons=always"
 alias cd="z"
 
 # --------------------------------------------------
