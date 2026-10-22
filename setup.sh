@@ -61,6 +61,7 @@ alias rmrf="rm -rf"
 
 alias lgit="lazygit"
 alias ls="eza"
+alias cd="z"
 
 # --------------------------------------------------
 # Neovim configuration management
@@ -82,6 +83,11 @@ GH_REPO="git@github.com:raidelo"
 # Default editors
 export EDITOR=nvim
 export VISUAL=nvim
+
+# --------------------------------------------------
+# Zoxide configuration
+# --------------------------------------------------
+eval "$(zoxide init bash)"
 
 # <<< raidelo setup <<<
 

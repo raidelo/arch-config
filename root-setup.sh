@@ -56,6 +56,7 @@ pacman -S --needed --noconfirm \
   lazygit \
   eza \
   bat \
+  zoxide \
   sudo \
   base-devel
 
