@@ -57,6 +57,7 @@ pacman -S --needed --noconfirm \
   eza \
   bat \
   zoxide \
+  yazi \
   sudo \
   base-devel
 
